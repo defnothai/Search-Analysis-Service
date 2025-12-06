@@ -1,0 +1,369 @@
+/* ================================================
+   HEADER COMPONENT - PERFORMANCE OPTIMIZED
+   ================================================ */
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: var(--header-height, 70px);
+    /* Reduced height from 80px to 70px */
+    /* Modern 2025 Gradient Background */
+    background: linear-gradient(135deg,
+            rgba(99, 102, 241, 0.95) 0%,
+            rgba(139, 92, 246, 0.95) 50%,
+            rgba(236, 72, 153, 0.95) 100%);
+    backdrop-filter: blur(20px) saturate(180%);
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 0 var(--space-5, 2rem);
+    color: white;
+    z-index: var(--z-fixed, 100);
+    /* Reduced z-index from 1000 to 100 */
+    /* Modern 2025 Glass Morphism Shadow */
+    box-shadow: 0 8px 32px rgba(99, 102, 241, 0.3),
+        0 1px 0 rgba(255, 255, 255, 0.1) inset;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    /* Performance optimizations */
+    will-change: transform;
+    transform: translateZ(0);
+    transition: all 300ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Enhanced header shadow on scroll */
+.header.scrolled {
+    background: linear-gradient(135deg,
+            rgba(99, 102, 241, 0.98) 0%,
+            rgba(139, 92, 246, 0.98) 50%,
+            rgba(236, 72, 153, 0.98) 100%);
+    box-shadow: 0 16px 48px rgba(99, 102, 241, 0.4),
+        0 1px 0 rgba(255, 255, 255, 0.1) inset;
+    transform: translateY(-1px);
+}
+
+.header-left {
+    font-size: var(--text-xl);
+    font-weight: var(--font-bold);
+    justify-self: start;
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    /* GPU acceleration for smooth animations */
+    transform: translateZ(0);
+}
+
+.header-left::before {
+   
+    font-size: var(--text-2xl);
+    margin-right: var(--space-2);
+}
+
+.header-center {
+    justify-self: center;
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+}
+
+.header-right {
+    justify-self: end;
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+/* Navigation items */
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.header-nav-item {
+    position: relative;
+}
+
+.header-nav-link {
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    font-weight: var(--font-medium, 500);
+    font-size: var(--text-sm, 0.875rem);
+    padding: var(--space-2, 0.5rem) var(--space-3, 0.75rem);
+    border-radius: var(--radius-md, 8px);
+    transition: all 300ms cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    align-items: center;
+    gap: var(--space-2, 0.5rem);
+    position: relative;
+    overflow: hidden;
+}
+
+.header-nav-link::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+    border-radius: inherit;
+    opacity: 0;
+    transition: opacity 300ms ease;
+}
+
+.header-nav-link:hover::before {
+    opacity: 1;
+}
+
+.header-nav-link:hover {
+    color: white;
+    transform: translateY(-2px);
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.header-nav-link.active {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1));
+    color: white;
+    font-weight: var(--font-semibold, 600);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Logout button - Enhanced design */
+.logout-button {
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    color: var(--text-inverse);
+    padding: var(--space-2) var(--space-4);
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    font-weight: var(--font-medium);
+    font-size: var(--text-sm);
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    transition: all var(--transition-fast);
+    /* Performance optimization */
+    will-change: transform, background-color;
+    transform: translateZ(0);
+}
+
+.logout-button:hover {
+    background-color: rgba(255, 255, 255, 0.95);
+    color: #d32f2f;
+    border-color: rgba(255, 255, 255, 0.95);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.logout-button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logout-button:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3);
+}
+
+/* Icon for logout button */
+.logout-button::before {
+    content: "↗";
+    font-size: var(--text-base);
+    transform: rotate(45deg);
+    transition: transform var(--transition-fast);
+}
+
+.logout-button:hover::before {
+    transform: rotate(45deg) scale(1.1);
+}
+
+/* User profile section */
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-2);
+    border-radius: var(--radius-lg);
+    transition: background-color var(--transition-fast);
+}
+
+.user-profile:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.user-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: var(--radius-full);
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0.1) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: var(--font-bold);
+    font-size: var(--text-sm);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.user-name {
+    font-size: var(--text-sm);
+    font-weight: var(--font-medium);
+    line-height: 1.2;
+}
+
+.user-role {
+    font-size: var(--text-xs);
+    opacity: 0.8;
+    line-height: 1.2;
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+    .header {
+        grid-template-columns: 1fr auto;
+        padding: 0 var(--space-4);
+    }
+
+    .header-center {
+        display: none;
+    }
+
+    .header-right {
+        justify-self: end;
+    }
+
+    .header-left {
+        font-size: var(--text-lg);
+    }
+
+    .logout-button {
+        padding: var(--space-2) var(--space-3);
+        font-size: var(--text-xs);
+    }
+
+    .user-info {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        padding: 0 var(--space-3);
+    }
+
+    .header-left::before {
+        display: none;
+    }
+
+    .logout-button span {
+        display: none;
+    }
+
+    .logout-button {
+        min-width: auto;
+        padding: var(--space-2);
+    }
+}
+
+/* Animation for header appearance */
+@keyframes slideDown {
+    from {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.header {
+    animation: slideDown 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Performance optimization for scroll events */
+.header-scroll-container {
+    height: var(--header-height);
+}
+
+/* Accessibility improvements */
+@media (prefers-reduced-motion: reduce) {
+    .header {
+        animation: none;
+    }
+
+    .logout-button,
+    .header-nav-link {
+        transition: none;
+    }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .header {
+        border-bottom: 2px solid;
+    }
+
+    .logout-button {
+        border-width: 3px;
+    }
+}
+
+/* ================================================
+   RESPONSIVE DESIGN FOR HEADER
+   ================================================ */
+
+/* Tablet styles */
+@media (max-width: 768px) {
+    .header {
+        height: var(--header-height, 65px);
+        padding: 0 var(--space-4, 1rem);
+    }
+
+    .header-left {
+        font-size: var(--text-lg, 1.125rem);
+    }
+
+    .logout-button {
+        padding: var(--space-1, 0.25rem) var(--space-3, 0.75rem);
+        font-size: var(--text-xs, 0.75rem);
+    }
+}
+
+/* Mobile styles */
+@media (max-width: 480px) {
+    .header {
+        height: var(--header-height, 60px);
+        padding: 0 var(--space-3, 0.75rem);
+        grid-template-columns: 1fr auto;
+    }
+
+    .header-left {
+        font-size: var(--text-base, 1rem);
+    }
+
+    .header-center {
+        display: none;
+        /* Hide center section on mobile */
+    }
+
+    .logout-button {
+        padding: var(--space-1, 0.25rem) var(--space-2, 0.5rem);
+        font-size: var(--text-xs, 0.75rem);
+    }
+
+    .logout-button::before {
+        font-size: var(--text-sm, 0.875rem);
+    }
+}

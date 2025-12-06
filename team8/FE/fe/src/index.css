@@ -1,0 +1,402 @@
+/* ================================================
+   ULTRA MODERN CSS 2025 - NEXT GENERATION DESIGN
+   ================================================ */
+
+/* CSS Reset với modern approach */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    /* Modern scrolling */
+    scroll-behavior: smooth;
+    scroll-padding-top: 2rem;
+    /* Enhanced typography */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeSpeed;
+    /* Color scheme support */
+    color-scheme: light dark;
+}
+
+body {
+    /* Advanced font stack với variable fonts */
+    font-family: 'Inter Variable', 'SF Pro Display', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    /* Modern line-height cho readability */
+    line-height: 1.6;
+    /* GPU acceleration */
+    transform: translateZ(0);
+    /* Advanced antialiasing */
+    -webkit-font-feature-settings: "liga", "kern";
+    font-feature-settings: "liga", "kern";
+    /* Motion preferences */
+    scroll-behavior: smooth;
+}
+
+/* ================================================
+   2025 ULTRA MODERN COLOR SYSTEM
+   ================================================ */
+
+:root {
+    /* === NEON CYBER PALETTE === */
+    --neon-pink: #ff0080;
+    --neon-blue: #00d4ff;
+    --neon-green: #39ff14;
+    --neon-purple: #bc13fe;
+    --neon-orange: #ff6600;
+    --neon-yellow: #ffff00;
+
+    /* === Y2K REVIVAL COLORS === */
+    --y2k-chrome: linear-gradient(45deg, #c0c0c0, #ffffff, #c0c0c0);
+    --y2k-holographic: linear-gradient(45deg, #ff00ff, #00ffff, #ffff00, #ff00ff);
+    --y2k-matrix: #00ff41;
+    --y2k-plasma: radial-gradient(circle, #ff00ff, #8000ff, #0080ff);
+
+    /* === BRUTALIST MONOCHROME === */
+    --brutal-black: #000000;
+    --brutal-white: #ffffff;
+    --brutal-red: #ff0000;
+    --brutal-concrete: #bebebe;
+
+    /* === MODERN NEUTRALS === */
+    --neutral-50: #fafafa;
+    --neutral-100: #f5f5f5;
+    --neutral-900: #171717;
+    --neutral-950: #0a0a0a;
+
+    /* === ADVANCED GRADIENTS === */
+    --gradient-cyber: linear-gradient(135deg, var(--neon-pink) 0%, var(--neon-blue) 50%, var(--neon-purple) 100%);
+    --gradient-aurora: linear-gradient(135deg, #00ff87 0%, #60efff 25%, #ff61d6 50%, #ffa945 75%, #ff6b6b 100%);
+    --gradient-hologram: conic-gradient(from 0deg, #ff00ff, #00ffff, #ffff00, #ff00ff);
+    --gradient-sunset: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --gradient-ocean: linear-gradient(135deg, #667db6 0%, #0082c8 25%, #0082c8 75%, #667db6 100%);
+
+    /* === NEUMORPHISM SYSTEM === */
+    --neu-bg: #e0e5ec;
+    --neu-shadow-dark: #a3b1c6;
+    --neu-shadow-light: #ffffff;
+    --neu-inset-dark: inset 5px 5px 10px var(--neu-shadow-dark);
+    --neu-inset-light: inset -5px -5px 10px var(--neu-shadow-light);
+    --neu-raised: 5px 5px 10px var(--neu-shadow-dark), -5px -5px 10px var(--neu-shadow-light);
+
+    /* === GLASSMORPHISM 3.0 === */
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    --glass-backdrop: blur(20px) saturate(180%) contrast(120%);
+
+    /* === ADVANCED SPACING SYSTEM === */
+    --space-3xs: 0.125rem;
+    /* 2px */
+    --space-2xs: 0.25rem;
+    /* 4px */
+    --space-xs: 0.5rem;
+    /* 8px */
+    --space-sm: 0.75rem;
+    /* 12px */
+    --space-md: 1rem;
+    /* 16px */
+    --space-lg: 1.5rem;
+    /* 24px */
+    --space-xl: 2rem;
+    /* 32px */
+    --space-2xl: 3rem;
+    /* 48px */
+    --space-3xl: 4rem;
+    /* 64px */
+    --space-4xl: 6rem;
+    /* 96px */
+    --space-5xl: 8rem;
+    /* 128px */
+
+    /* === MODERN BORDER RADIUS === */
+    --radius-none: 0;
+    --radius-sm: 0.25rem;
+    --radius-md: 0.5rem;
+    --radius-lg: 0.75rem;
+    --radius-xl: 1rem;
+    --radius-2xl: 1.5rem;
+    --radius-3xl: 2rem;
+    --radius-full: 9999px;
+    --radius-blob: 30% 70% 70% 30% / 30% 30% 70% 70%;
+
+    /* === NEXT-GEN SHADOWS === */
+    --shadow-soft: 0 1px 3px rgba(0, 0, 0, 0.1);
+    --shadow-medium: 0 4px 12px rgba(0, 0, 0, 0.1);
+    --shadow-large: 0 8px 30px rgba(0, 0, 0, 0.12);
+    --shadow-glow: 0 0 20px var(--neon-blue);
+    --shadow-neon: 0 0 5px currentColor, 0 0 10px currentColor, 0 0 15px currentColor;
+    --shadow-brutal: 8px 8px 0px var(--brutal-black);
+
+    /* === ADVANCED TRANSITIONS === */
+    --transition-quick: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-base: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-slow: 400ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: 600ms cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    --transition-spring: 800ms cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+    /* === TYPOGRAPHY SCALE === */
+    --text-xs: 0.75rem;
+    /* 12px */
+    --text-sm: 0.875rem;
+    /* 14px */
+    --text-base: 1rem;
+    /* 16px */
+    --text-lg: 1.125rem;
+    /* 18px */
+    --text-xl: 1.25rem;
+    /* 20px */
+    --text-2xl: 1.5rem;
+    /* 24px */
+    --text-3xl: 1.875rem;
+    /* 30px */
+    --text-4xl: 2.25rem;
+    /* 36px */
+    --text-5xl: 3rem;
+    /* 48px */
+    --text-6xl: 3.75rem;
+    /* 60px */
+    --text-7xl: 4.5rem;
+    /* 72px */
+    --text-8xl: 6rem;
+    /* 96px */
+    --text-9xl: 8rem;
+    /* 128px */
+
+    /* === FONT WEIGHTS === */
+    --font-thin: 100;
+    --font-light: 300;
+    --font-normal: 400;
+    --font-medium: 500;
+    --font-semibold: 600;
+    --font-bold: 700;
+    --font-extrabold: 800;
+    --font-black: 900;
+}
+
+/* ================================================
+   ULTRA MODERN UTILITY CLASSES
+   ================================================ */
+
+/* Glass Morphism Components */
+.glass {
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-backdrop);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+}
+
+.glass-intense {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(40px) saturate(200%) contrast(130%);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 16px 64px rgba(0, 0, 0, 0.2);
+}
+
+/* Neumorphism Components */
+.neu-raised {
+    background: var(--neu-bg);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--neu-raised);
+}
+
+.neu-inset {
+    background: var(--neu-bg);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--neu-inset-dark), var(--neu-inset-light);
+}
+
+/* Neon Effects */
+.neon-text {
+    color: var(--neon-blue);
+    text-shadow: var(--shadow-neon);
+    animation: neon-pulse 2s ease-in-out infinite alternate;
+}
+
+@keyframes neon-pulse {
+    from {
+        filter: brightness(1) saturate(1);
+    }
+
+    to {
+        filter: brightness(1.2) saturate(1.5);
+    }
+}
+
+/* Y2K Style Elements */
+.y2k-chrome {
+    background: var(--y2k-chrome);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: var(--font-black);
+}
+
+.y2k-holographic {
+    background: var(--y2k-holographic);
+    background-size: 200% 200%;
+    animation: holographic-shift 3s ease infinite;
+}
+
+@keyframes holographic-shift {
+
+    0%,
+    100% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+/* Brutalist Elements */
+.brutal-card {
+    background: var(--brutal-white);
+    border: 4px solid var(--brutal-black);
+    box-shadow: var(--shadow-brutal);
+    transform: rotate(-1deg);
+    transition: var(--transition-bounce);
+}
+
+.brutal-card:hover {
+    transform: rotate(0deg) scale(1.02);
+    box-shadow: 12px 12px 0px var(--brutal-black);
+}
+
+/* Modern Layout Utilities */
+.container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 var(--space-lg);
+}
+
+.flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.grid-auto {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--space-lg);
+}
+
+/* Advanced Animations */
+.slide-in {
+    animation: slide-in 0.6s var(--transition-spring);
+}
+
+@keyframes slide-in {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in-up {
+    animation: fade-in-up 0.8s var(--transition-base);
+}
+
+@keyframes fade-in-up {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.scale-in {
+    animation: scale-in 0.5s var(--transition-bounce);
+}
+
+@keyframes scale-in {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Micro-interactions */
+.interactive {
+    cursor: pointer;
+    transition: var(--transition-quick);
+}
+
+.interactive:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1);
+}
+
+.interactive:active {
+    transform: translateY(0);
+    transition: var(--transition-quick);
+}
+
+/* Modern Focus States */
+.focus-ring:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5);
+    border-radius: var(--radius-md);
+}
+
+/* Responsive Typography */
+.text-fluid {
+    font-size: clamp(var(--text-lg), 4vw, var(--text-4xl));
+    line-height: 1.2;
+}
+
+.text-hero {
+    font-size: clamp(var(--text-4xl), 8vw, var(--text-8xl));
+    font-weight: var(--font-black);
+    line-height: 0.9;
+    letter-spacing: -0.02em;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --glass-bg: rgba(0, 0, 0, 0.1);
+        --glass-border: rgba(255, 255, 255, 0.1);
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+    .glass {
+        background: rgba(255, 255, 255, 0.9);
+        border: 2px solid var(--brutal-black);
+    }
+}

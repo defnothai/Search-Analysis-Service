@@ -1,0 +1,38 @@
+{
+  "analysis": {
+    "char_filter": {
+      "vi_char_map": {
+        "type": "mapping",
+        "mappings": ["đ => d", "Đ => D"]
+      }
+    },
+    "filter": {
+      "vi_fold": {
+        "type": "asciifolding",
+        "preserve_original": true
+      },
+      "vi_synonyms": {
+        "type": "synonym_graph",
+        "lenient": true,
+        "synonyms": [
+          "điện thoại, dien thoai, dthoai",
+          "laptop gaming, laptop chiến game, loptap"
+        ]
+      }
+    },
+    "normalizer": {
+      "lc_normalizer": {
+        "type": "custom",
+        "filter": ["lowercase", "asciifolding"]
+      }
+    },
+    "analyzer": {
+      "vi_text": {
+        "type": "custom",
+        "tokenizer": "standard",
+        "char_filter": ["vi_char_map"],
+        "filter": ["lowercase", "vi_fold", "vi_synonyms"]
+      }
+    }
+  }
+}

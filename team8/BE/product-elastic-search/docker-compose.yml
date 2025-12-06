@@ -1,0 +1,11 @@
+version: "3.8"
+
+services:
+  product-elastic-search:
+    build: .
+    container_name: product-elastic-search
+    env_file:
+      - .env
+    ports:
+      - "8080:8080"
+    restart: always

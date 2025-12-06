@@ -1,0 +1,57 @@
+{
+  "properties": {
+    "id": { "type": "keyword" },
+
+    "name": {
+      "type": "text",
+      "analyzer": "vi_text",
+      "search_analyzer": "vi_text",
+      "fields": {
+        "raw":  { "type": "keyword", "normalizer": "lc_normalizer" },
+        "sort": { "type": "keyword", "normalizer": "lc_normalizer" }
+      }
+    },
+
+    "description": {
+      "type": "text",
+      "analyzer": "vi_text",
+      "search_analyzer": "vi_text"
+    },
+
+    "categoryName": {
+      "type": "text",
+      "analyzer": "vi_text",
+      "search_analyzer": "vi_text",
+      "fields": {
+        "raw":  { "type": "keyword", "normalizer": "lc_normalizer" },
+        "sort": { "type": "keyword", "normalizer": "lc_normalizer" }
+      }
+    },
+
+    "brandName": {
+      "type": "text",
+      "analyzer": "vi_text",
+      "search_analyzer": "vi_text",
+      "fields": {
+        "raw":  { "type": "keyword", "normalizer": "lc_normalizer" },
+        "sort": { "type": "keyword", "normalizer": "lc_normalizer" }
+      }
+    },
+
+    "price":     { "type": "double"  },
+    "quantity":  { "type": "integer" },
+    "categoryId":{ "type": "long"    },
+    "brandId":   { "type": "long"    },
+    "status":    { "type": "keyword" },
+    "isApproved":{ "type": "boolean" },
+    "createdBy": { "type": "long"    },
+
+    "suggest": {
+      "type": "completion",
+      "analyzer": "vi_text",
+      "search_analyzer": "vi_text",
+      "preserve_separators": true,
+      "preserve_position_increments": true
+    }
+  }
+}

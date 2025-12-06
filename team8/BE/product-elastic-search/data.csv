@@ -1,0 +1,103 @@
+name,description,price,quantity,brandName,categoryName,status,isApproved
+iPhone 15 Pro,Điện thoại cao cấp với chip A17 Pro màn hình Super Retina XDR và camera chuyên nghiệp,3200,50,Apple,Điện thoại,ACTIVE,true
+iPhone 15,Điện thoại thông minh hiệu năng mạnh mẽ camera sắc nét và nhiều màu sắc trẻ trung,1200,70,Apple,Điện thoại,ACTIVE,false
+iPhone 17 Pro Max,Siêu phẩm mới với bộ nhớ 2TB hiệu năng vượt trội và trải nghiệm đẳng cấp,1400,10,Apple,Điện thoại,ACTIVE,true
+Macbook Air M4,Laptop siêu mỏng nhẹ với chip Apple M4 pin lâu và màn hình Retina sắc nét,2800,30,Apple,Laptop,INACTIVE,true
+Nước hoa Minh Béo Sweet,Hương thơm ngọt ngào trẻ trung lưu hương lâu thích hợp cho cả ngày dài,500,80,Minh Béo,Nước hoa,ACTIVE,false
+Galaxy Z Flip 7,Điện thoại gập thế hệ mới với màn hình linh hoạt và thiết kế thời trang,1500,40,Samsung,Điện thoại,ACTIVE,true
+Samsung Galaxy S25 Ultra,Smartphone cao cấp với màn hình lớn camera siêu nét và pin bền bỉ,2000,60,Samsung,Điện thoại,DELETED,false
+Dell XPS 20,Laptop hiệu năng cao với màn hình InfinityEdge và thiết kế sang trọng,2200,25,Dell,Laptop,ACTIVE,true
+Lenovo ThinkPad X2,Dòng laptop doanh nhân bền bỉ bàn phím êm và bảo mật cao,2100,35,Lenovo,Laptop,ACTIVE,false
+Nước hoa Chanel No.5,Hương thơm kinh điển sang trọng và quý phái dành cho phái đẹp,3500,20,Chanel,Nước hoa,ACTIVE,true
+Tai nghe Bose QuietComfort,Tai nghe chống ồn chủ động âm thanh chất lượng cao và đeo thoải mái cả ngày,400,70,Bose,Tai nghe,INACTIVE,false
+Tai nghe Galaxy Buds X,Tai nghe không dây gọn nhẹ âm thanh trong trẻo và kết nối ổn định,300,50,Samsung,Tai nghe,ACTIVE,true
+Sony WH-1000XM6,Tai nghe chống ồn thế hệ mới với âm trầm mạnh mẽ và pin kéo dài,450,45,Sony,Tai nghe,ACTIVE,false
+Apple Watch Series 10,Đồng hồ thông minh với nhiều tính năng sức khỏe và màn hình Always On,600,90,Apple,Đồng hồ thông minh,ACTIVE,true
+Samsung Galaxy Watch 8,Đồng hồ thông minh thiết kế tinh tế hỗ trợ theo dõi sức khỏe toàn diện,500,80,Samsung,Đồng hồ thông minh,DELETED,true
+GoPro Hero 12,Camera hành trình siêu bền quay video 5.3K và chống rung mạnh mẽ,800,40,GoPro,Máy ảnh,ACTIVE,false
+Fujifilm X100VI,Máy ảnh compact cao cấp với cảm biến X Trans và phong cách retro,1500,20,Fujifilm,Máy ảnh,ACTIVE,true
+Canon EOS R8,Máy ảnh mirrorless full frame quay 4K và lấy nét Dual Pixel tốc độ cao,1800,15,Canon,Máy ảnh,INACTIVE,true
+Búp bê Barbie,Đồ chơi búp bê thời trang cao cấp an toàn và sáng tạo cho trẻ em,100,200,Mattel,Đồ chơi,ACTIVE,false
+Xe điều khiển từ xa,Đồ chơi công nghệ với tốc độ cao điều khiển dễ dàng và bền bỉ,250,150,Microsoft,Đồ chơi,ACTIVE,true
+Nước hoa Minh Béo Luxury,Hương thơm cao cấp pha trộn cổ điển và hiện đại tạo phong cách riêng biệt,600,60,Minh Béo,Nước hoa,DELETED,false
+Laptop Lenovo Legion,Laptop gaming mạnh mẽ với card đồ họa rời tản nhiệt tối ưu và màn hình 165Hz,2000,25,Lenovo,Laptop,ACTIVE,true
+Microsoft Laptop Series 01,Laptop hiệu năng cao\, mỏng nhẹ\, pin bền và phù hợp cho công việc lẫn học tập.,1576,50,Microsoft,Laptop,ACTIVE,True
+Chanel Nước hoa Series 02,Nước hoa cao cấp hương thơm quyến rũ\, sang trọng và lưu hương lâu.,1566,76,Chanel,Nước hoa,ACTIVE,True
+Lenovo Laptop Series 03,Laptop hiệu năng cao\, mỏng nhẹ\, pin bền và phù hợp cho công việc lẫn học tập.,3662,21,Lenovo,Laptop,ACTIVE,True
+GoPro Máy ảnh Series 04,Máy ảnh kỹ thuật số chất lượng cao\, cảm biến tiên tiến\, chụp ảnh sắc nét.,2226,128,GoPro,Máy ảnh,ACTIVE,True
+Dell Laptop Series 05,Laptop hiệu năng cao\, mỏng nhẹ\, pin bền và phù hợp cho công việc lẫn học tập.,1790,72,Dell,Laptop,ACTIVE,True
+Sony Tai nghe Series 06,Tai nghe không dây âm thanh chất lượng cao\, chống ồn chủ động.,3427,158,Sony,Tai nghe,ACTIVE,True
+Minh Béo Nước hoa Series 07,Nước hoa cao cấp hương thơm quyến rũ\, sang trọng và lưu hương lâu.,534,128,Minh Béo,Nước hoa,ACTIVE,True
+Chanel Nước hoa Series 08,Nước hoa cao cấp hương thơm quyến rũ\, sang trọng và lưu hương lâu.,3034,132,Chanel,Nước hoa,ACTIVE,True
+GoPro Máy ảnh Series 09,Máy ảnh kỹ thuật số chất lượng cao\, cảm biến tiên tiến\, chụp ảnh sắc nét.,3042,181,GoPro,Máy ảnh,ACTIVE,True
+Apple Điện thoại Series 10,Điện thoại thông minh cao cấp với hiệu năng mạnh mẽ và camera vượt trội.,1822,187,Apple,Điện thoại,ACTIVE,True
+Microsoft Laptop Series 11,Laptop hiệu năng cao\, mỏng nhẹ\, pin bền và phù hợp cho công việc lẫn học tập.,396,16,Microsoft,Laptop,ACTIVE,True
+Chanel Nước hoa Series 12,Nước hoa cao cấp hương thơm quyến rũ\, sang trọng và lưu hương lâu.,3290,105,Chanel,Nước hoa,ACTIVE,True
+Minh Béo Nước hoa Series 13,Nước hoa cao cấp hương thơm quyến rũ\, sang trọng và lưu hương lâu.,3752,173,Minh Béo,Nước hoa,ACTIVE,True
+Sony Tai nghe Series 14,Tai nghe không dây âm thanh chất lượng cao\, chống ồn chủ động.,738,192,Sony,Tai nghe,ACTIVE,True
+Apple Đồng hồ thông minh Series 15,Đồng hồ thông minh hỗ trợ sức khỏe\, thể thao và kết nối tiện lợi.,684,86,Apple,Đồng hồ thông minh,ACTIVE,True
+Sony Tai nghe Series 16,Tai nghe không dây âm thanh chất lượng cao\, chống ồn chủ động.,1494,145,Sony,Tai nghe,ACTIVE,True
+Mattel Đồ chơi Series 17,Đồ chơi sáng tạo\, an toàn và giúp phát triển tư duy cho trẻ.,374,93,Mattel,Đồ chơi,ACTIVE,True
+Canon Máy ảnh Series 18,Máy ảnh kỹ thuật số chất lượng cao\, cảm biến tiên tiến\, chụp ảnh sắc nét.,1098,74,Canon,Máy ảnh,ACTIVE,True
+GoPro Máy ảnh Series 19,Máy ảnh kỹ thuật số chất lượng cao\, cảm biến tiên tiến\, chụp ảnh sắc nét.,3488,179,GoPro,Máy ảnh,ACTIVE,True
+Bose Tai nghe Series 20,Tai nghe không dây âm thanh chất lượng cao\, chống ồn chủ động.,3788,195,Bose,Tai nghe,ACTIVE,True
+Canon Máy ảnh Series 21,Máy ảnh kỹ thuật số chất lượng cao\, cảm biến tiên tiến\, chụp ảnh sắc nét.,3497,111,Canon,Máy ảnh,ACTIVE,True
+Mattel Đồ chơi Series 22,Đồ chơi sáng tạo\, an toàn và giúp phát triển tư duy cho trẻ.,3746,93,Mattel,Đồ chơi,ACTIVE,True
+Microsoft Đồ chơi Series 23,Đồ chơi sáng tạo\, an toàn và giúp phát triển tư duy cho trẻ.,2869,111,Microsoft,Đồ chơi,ACTIVE,True
+Minh Béo Nước hoa Series 24,Nước hoa cao cấp hương thơm quyến rũ\, sang trọng và lưu hương lâu.,3901,190,Minh Béo,Nước hoa,ACTIVE,True
+Canon Máy ảnh Series 25,Máy ảnh kỹ thuật số chất lượng cao\, cảm biến tiên tiến\, chụp ảnh sắc nét.,3986,85,Canon,Máy ảnh,ACTIVE,True
+Samsung Tai nghe Series 26,Tai nghe không dây âm thanh chất lượng cao\, chống ồn chủ động.,1175,15,Samsung,Tai nghe,ACTIVE,True
+Sony Máy ảnh Series 27,Máy ảnh kỹ thuật số chất lượng cao\, cảm biến tiên tiến\, chụp ảnh sắc nét.,1510,23,Sony,Máy ảnh,ACTIVE,True
+Dell Laptop Series 28,Laptop hiệu năng cao\, mỏng nhẹ\, pin bền và phù hợp cho công việc lẫn học tập.,2906,68,Dell,Laptop,ACTIVE,True
+Mattel Đồ chơi Series 29,Đồ chơi sáng tạo\, an toàn và giúp phát triển tư duy cho trẻ.,2964,143,Mattel,Đồ chơi,ACTIVE,True
+GoPro Máy ảnh Series 30,Máy ảnh kỹ thuật số chất lượng cao\, cảm biến tiên tiến\, chụp ảnh sắc nét.,3910,84,GoPro,Máy ảnh,ACTIVE,True
+Canon Máy ảnh Series 31,Máy ảnh kỹ thuật số chất lượng cao\, cảm biến tiên tiến\, chụp ảnh sắc nét.,2261,123,Canon,Máy ảnh,ACTIVE,True
+Minh Béo Nước hoa Series 32,Nước hoa cao cấp hương thơm quyến rũ\, sang trọng và lưu hương lâu.,1283,84,Minh Béo,Nước hoa,ACTIVE,True
+GoPro Máy ảnh Series 33,Máy ảnh kỹ thuật số chất lượng cao\, cảm biến tiên tiến\, chụp ảnh sắc nét.,1337,161,GoPro,Máy ảnh,ACTIVE,True
+Sony Tai nghe Series 34,Tai nghe không dây âm thanh chất lượng cao\, chống ồn chủ động.,2388,68,Sony,Tai nghe,ACTIVE,True
+Canon Máy ảnh Series 35,Máy ảnh kỹ thuật số chất lượng cao\, cảm biến tiên tiến\, chụp ảnh sắc nét.,3059,50,Canon,Máy ảnh,ACTIVE,True
+Sony Tai nghe Series 36,Tai nghe không dây âm thanh chất lượng cao\, chống ồn chủ động.,2498,55,Sony,Tai nghe,ACTIVE,True
+Bose Tai nghe Series 37,Tai nghe không dây âm thanh chất lượng cao\, chống ồn chủ động.,3449,37,Bose,Tai nghe,ACTIVE,True
+Mattel Đồ chơi Series 38,Đồ chơi sáng tạo\, an toàn và giúp phát triển tư duy cho trẻ.,350,96,Mattel,Đồ chơi,ACTIVE,True
+Microsoft Đồ chơi Series 39,Đồ chơi sáng tạo\, an toàn và giúp phát triển tư duy cho trẻ.,611,54,Microsoft,Đồ chơi,ACTIVE,True
+Lenovo Laptop Series 40,Laptop hiệu năng cao\, mỏng nhẹ\, pin bền và phù hợp cho công việc lẫn học tập.,2021,129,Lenovo,Laptop,ACTIVE,True
+Dell Laptop Series 41,Laptop hiệu năng cao\, mỏng nhẹ\, pin bền và phù hợp cho công việc lẫn học tập.,3120,151,Dell,Laptop,ACTIVE,True
+Microsoft Đồ chơi Series 42,Đồ chơi sáng tạo\, an toàn và giúp phát triển tư duy cho trẻ.,1316,192,Microsoft,Đồ chơi,ACTIVE,True
+Dell Laptop Series 43,Laptop hiệu năng cao\, mỏng nhẹ\, pin bền và phù hợp cho công việc lẫn học tập.,2811,149,Dell,Laptop,ACTIVE,True
+Canon Máy ảnh Series 44,Máy ảnh kỹ thuật số chất lượng cao\, cảm biến tiên tiến\, chụp ảnh sắc nét.,967,54,Canon,Máy ảnh,ACTIVE,True
+Sony Tai nghe Series 45,Tai nghe không dây âm thanh chất lượng cao\, chống ồn chủ động.,3167,150,Sony,Tai nghe,ACTIVE,True
+Lenovo Laptop Series 46,Laptop hiệu năng cao\, mỏng nhẹ\, pin bền và phù hợp cho công việc lẫn học tập.,3902,192,Lenovo,Laptop,ACTIVE,True
+Bose Tai nghe Series 47,Tai nghe không dây âm thanh chất lượng cao\, chống ồn chủ động.,3521,178,Bose,Tai nghe,ACTIVE,True
+Fujifilm Máy ảnh Series 48,Máy ảnh kỹ thuật số chất lượng cao\, cảm biến tiên tiến\, chụp ảnh sắc nét.,808,137,Fujifilm,Máy ảnh,ACTIVE,True
+Apple Điện thoại Series 49,Điện thoại thông minh cao cấp với hiệu năng mạnh mẽ và camera vượt trội.,2347,21,Apple,Điện thoại,ACTIVE,True
+GoPro Máy ảnh Series 50,Máy ảnh kỹ thuật số chất lượng cao\, cảm biến tiên tiến\, chụp ảnh sắc nét.,3993,156,GoPro,Máy ảnh,ACTIVE,True
+Microsoft Laptop Series 51,Laptop hiệu năng cao\, mỏng nhẹ\, pin bền và phù hợp cho công việc lẫn học tập.,3063,80,Microsoft,Laptop,ACTIVE,True
+Canon Máy ảnh Series 52,Máy ảnh kỹ thuật số chất lượng cao\, cảm biến tiên tiến\, chụp ảnh sắc nét.,2893,102,Canon,Máy ảnh,ACTIVE,True
+Mattel Đồ chơi Series 53,Đồ chơi sáng tạo\, an toàn và giúp phát triển tư duy cho trẻ.,2650,110,Mattel,Đồ chơi,ACTIVE,True
+Samsung Điện thoại Series 54,Điện thoại thông minh cao cấp với hiệu năng mạnh mẽ và camera vượt trội.,942,198,Samsung,Điện thoại,ACTIVE,True
+Chanel Nước hoa Series 55,Nước hoa cao cấp hương thơm quyến rũ\, sang trọng và lưu hương lâu.,1934,200,Chanel,Nước hoa,ACTIVE,True
+Bose Tai nghe Series 56,Tai nghe không dây âm thanh chất lượng cao\, chống ồn chủ động.,1211,49,Bose,Tai nghe,ACTIVE,True
+Mattel Đồ chơi Series 57,Đồ chơi sáng tạo\, an toàn và giúp phát triển tư duy cho trẻ.,2170,173,Mattel,Đồ chơi,ACTIVE,True
+Mattel Đồ chơi Series 58,Đồ chơi sáng tạo\, an toàn và giúp phát triển tư duy cho trẻ.,860,104,Mattel,Đồ chơi,ACTIVE,True
+Samsung Điện thoại Series 59,Điện thoại thông minh cao cấp với hiệu năng mạnh mẽ và camera vượt trội.,2427,175,Samsung,Điện thoại,ACTIVE,True
+Fujifilm Máy ảnh Series 60,Máy ảnh kỹ thuật số chất lượng cao\, cảm biến tiên tiến\, chụp ảnh sắc nét.,2964,112,Fujifilm,Máy ảnh,ACTIVE,True
+Chanel Nước hoa Series 61,Nước hoa cao cấp hương thơm quyến rũ\, sang trọng và lưu hương lâu.,3540,142,Chanel,Nước hoa,ACTIVE,True
+Fujifilm Máy ảnh Series 62,Máy ảnh kỹ thuật số chất lượng cao\, cảm biến tiên tiến\, chụp ảnh sắc nét.,3929,71,Fujifilm,Máy ảnh,ACTIVE,True
+Chanel Nước hoa Series 63,Nước hoa cao cấp hương thơm quyến rũ\, sang trọng và lưu hương lâu.,2557,161,Chanel,Nước hoa,ACTIVE,True
+Microsoft Laptop Series 64,Laptop hiệu năng cao\, mỏng nhẹ\, pin bền và phù hợp cho công việc lẫn học tập.,1870,15,Microsoft,Laptop,ACTIVE,True
+Lenovo Laptop Series 65,Laptop hiệu năng cao\, mỏng nhẹ\, pin bền và phù hợp cho công việc lẫn học tập.,3090,119,Lenovo,Laptop,ACTIVE,True
+Fujifilm Máy ảnh Series 66,Máy ảnh kỹ thuật số chất lượng cao\, cảm biến tiên tiến\, chụp ảnh sắc nét.,3815,21,Fujifilm,Máy ảnh,ACTIVE,True
+Canon Máy ảnh Series 67,Máy ảnh kỹ thuật số chất lượng cao\, cảm biến tiên tiến\, chụp ảnh sắc nét.,1791,35,Canon,Máy ảnh,ACTIVE,True
+Chanel Nước hoa Series 68,Nước hoa cao cấp hương thơm quyến rũ\, sang trọng và lưu hương lâu.,2046,15,Chanel,Nước hoa,ACTIVE,True
+Chanel Nước hoa Series 69,Nước hoa cao cấp hương thơm quyến rũ\, sang trọng và lưu hương lâu.,2782,200,Chanel,Nước hoa,ACTIVE,True
+Samsung Đồng hồ thông minh Series 70,Đồng hồ thông minh hỗ trợ sức khỏe\, thể thao và kết nối tiện lợi.,1883,200,Samsung,Đồng hồ thông minh,ACTIVE,True
+Canon Máy ảnh Series 71,Máy ảnh kỹ thuật số chất lượng cao\, cảm biến tiên tiến\, chụp ảnh sắc nét.,2569,179,Canon,Máy ảnh,ACTIVE,True
+Bose Tai nghe Series 72,Tai nghe không dây âm thanh chất lượng cao\, chống ồn chủ động.,3405,118,Bose,Tai nghe,ACTIVE,True
+Fujifilm Máy ảnh Series 73,Máy ảnh kỹ thuật số chất lượng cao\, cảm biến tiên tiến\, chụp ảnh sắc nét.,1109,77,Fujifilm,Máy ảnh,ACTIVE,True
+Fujifilm Máy ảnh Series 74,Máy ảnh kỹ thuật số chất lượng cao\, cảm biến tiên tiến\, chụp ảnh sắc nét.,3471,140,Fujifilm,Máy ảnh,ACTIVE,True
+Lenovo Laptop Series 75,Laptop hiệu năng cao\, mỏng nhẹ\, pin bền và phù hợp cho công việc lẫn học tập.,1338,123,Lenovo,Laptop,ACTIVE,True
+Mattel Đồ chơi Series 76,Đồ chơi sáng tạo\, an toàn và giúp phát triển tư duy cho trẻ.,1816,173,Mattel,Đồ chơi,ACTIVE,True
+Chanel Nước hoa Series 77,Nước hoa cao cấp hương thơm quyến rũ\, sang trọng và lưu hương lâu.,2833,58,Chanel,Nước hoa,ACTIVE,True
+GoPro Máy ảnh Series 78,Máy ảnh kỹ thuật số chất lượng cao\, cảm biến tiên tiến\, chụp ảnh sắc nét.,4000,111,GoPro,Máy ảnh,ACTIVE,True
+
+

@@ -1,0 +1,42 @@
+{
+    "properties": {
+      "timestamp": {
+        "type": "date"
+      },
+      "traceId": {
+        "type": "keyword"
+      },
+      "userId": {
+        "type": "long"
+      },
+      "sessionId": {
+        "type": "keyword"
+      },
+      "searchTerm": {
+        "type": "text",
+        "analyzer": "vi_text",
+        "fields": {
+          "raw": {
+            "type": "keyword",
+            "normalizer": "lc_normalizer"
+          }
+        }
+      },
+      "filters": {
+        "type": "object",
+        "enabled": true
+      },
+      "page": {
+        "type": "integer"
+      },
+      "size": {
+        "type": "integer"
+      },
+      "resultsCount": {
+        "type": "long"
+      },
+      "latencyMs": {
+        "type": "long"
+      }
+    }
+}

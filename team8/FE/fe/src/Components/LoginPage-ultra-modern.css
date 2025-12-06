@@ -1,0 +1,426 @@
+/* LoginPage.css - Ultra Modern 2025 Cyber Authentication */
+
+/* Main container với Cyber Matrix Environment */
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-lg);
+    /* Ultra-advanced Cyber Matrix Background */
+    background:
+        radial-gradient(circle at 20% 20%, var(--neon-cyan) 0%, transparent 40%),
+        radial-gradient(circle at 80% 20%, var(--neon-purple) 0%, transparent 40%),
+        radial-gradient(circle at 20% 80%, var(--neon-pink) 0%, transparent 40%),
+        radial-gradient(circle at 80% 80%, var(--neon-green) 0%, transparent 40%),
+        linear-gradient(135deg, var(--dark-bg) 0%, var(--darker-bg) 100%);
+    background-size: 400% 400%;
+    background-attachment: fixed;
+    animation: cyber-matrix-flow 25s ease-in-out infinite;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Advanced cyber grid system */
+.login-container::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image:
+        linear-gradient(rgba(0, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(45deg, rgba(255, 0, 255, 0.02) 1px, transparent 1px);
+    background-size: 80px 80px, 80px 80px, 60px 60px;
+    z-index: 1;
+    animation: cyber-grid-drift 30s linear infinite;
+    pointer-events: none;
+}
+
+/* Floating cyber particles */
+.login-container::after {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image:
+        radial-gradient(3px 3px at 30px 40px, var(--neon-cyan), transparent),
+        radial-gradient(2px 2px at 80px 90px, var(--neon-pink), transparent),
+        radial-gradient(4px 4px at 150px 60px, var(--neon-green), transparent),
+        radial-gradient(2px 2px at 200px 120px, var(--neon-purple), transparent);
+    background-repeat: repeat;
+    background-size: 250px 250px;
+    z-index: 1;
+    animation: particles-cyber-float 35s linear infinite;
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+@keyframes cyber-matrix-flow {
+
+    0%,
+    100% {
+        background-position: 0% 50%;
+        filter: hue-rotate(0deg) brightness(1) contrast(1.2);
+    }
+
+    25% {
+        background-position: 100% 25%;
+        filter: hue-rotate(90deg) brightness(1.1) contrast(1.3);
+    }
+
+    50% {
+        background-position: 50% 100%;
+        filter: hue-rotate(180deg) brightness(0.9) contrast(1.1);
+    }
+
+    75% {
+        background-position: 0% 75%;
+        filter: hue-rotate(270deg) brightness(1.2) contrast(1.4);
+    }
+}
+
+@keyframes cyber-grid-drift {
+    0% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+
+    25% {
+        transform: translate(-40px, -40px) rotate(0.5deg);
+    }
+
+    50% {
+        transform: translate(-80px, -80px) rotate(0deg);
+    }
+
+    75% {
+        transform: translate(-40px, -40px) rotate(-0.5deg);
+    }
+
+    100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+}
+
+@keyframes particles-cyber-float {
+    0% {
+        transform: translateY(0px) translateX(0px) rotate(0deg);
+    }
+
+    33% {
+        transform: translateY(-30px) translateX(15px) rotate(120deg);
+    }
+
+    66% {
+        transform: translateY(-60px) translateX(-15px) rotate(240deg);
+    }
+
+    100% {
+        transform: translateY(-90px) translateX(0px) rotate(360deg);
+    }
+}
+
+/* Ultra-modern login form với Glassmorphism 3.0 */
+.login-form {
+    background: linear-gradient(135deg,
+            rgba(255, 255, 255, 0.08) 0%,
+            rgba(255, 255, 255, 0.03) 100%);
+    backdrop-filter: blur(40px) saturate(200%) contrast(120%);
+    border-radius: var(--radius-3xl);
+    border: 2px solid;
+    border-image: var(--y2k-holographic) 1;
+    box-shadow:
+        0 32px 64px rgba(0, 0, 0, 0.3),
+        0 16px 32px rgba(0, 212, 255, 0.2),
+        inset 0 2px 0 rgba(255, 255, 255, 0.2),
+        inset 0 -2px 0 rgba(0, 212, 255, 0.1);
+    padding: var(--space-2xl);
+    width: 100%;
+    max-width: 450px;
+    position: relative;
+    z-index: 10;
+    /* Entrance animation */
+    animation: login-form-entrance 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+@keyframes login-form-entrance {
+    0% {
+        opacity: 0;
+        transform: translateY(80px) scale(0.8);
+        filter: blur(20px);
+    }
+
+    60% {
+        opacity: 0.8;
+        transform: translateY(-10px) scale(1.05);
+        filter: blur(5px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+    }
+}
+
+/* Holographic border animation */
+.login-form::before {
+    content: '';
+    position: absolute;
+    top: -3px;
+    left: -3px;
+    right: -3px;
+    bottom: -3px;
+    background: var(--y2k-holographic);
+    background-size: 200% 200%;
+    border-radius: var(--radius-3xl);
+    z-index: -1;
+    opacity: 0.4;
+    animation: holographic-login-border 6s linear infinite;
+}
+
+@keyframes holographic-login-border {
+
+    0%,
+    100% {
+        background-position: 0% 50%;
+    }
+
+    25% {
+        background-position: 100% 50%;
+    }
+
+    50% {
+        background-position: 100% 100%;
+    }
+
+    75% {
+        background-position: 0% 100%;
+    }
+}
+
+/* Form title với neon typography */
+.login-title {
+    font-size: clamp(2rem, 5vw, 2.8rem);
+    font-weight: 900;
+    text-align: center;
+    margin-bottom: var(--space-xl);
+    /* Y2K Cyber Typography */
+    background: var(--y2k-holographic);
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: neon-title-flow 4s ease-in-out infinite;
+    text-shadow:
+        0 0 30px rgba(0, 212, 255, 0.6),
+        0 0 60px rgba(255, 0, 255, 0.4);
+    filter: drop-shadow(0 0 15px rgba(0, 255, 255, 0.8));
+}
+
+@keyframes neon-title-flow {
+
+    0%,
+    100% {
+        background-position: 0% 50%;
+        filter: drop-shadow(0 0 15px rgba(0, 255, 255, 0.8)) hue-rotate(0deg);
+    }
+
+    50% {
+        background-position: 100% 50%;
+        filter: drop-shadow(0 0 20px rgba(255, 0, 255, 1)) hue-rotate(180deg);
+    }
+}
+
+/* Ultra-modern form groups */
+.form-group {
+    margin-bottom: var(--space-xl);
+    position: relative;
+}
+
+/* Next-gen form labels */
+.form-label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--text-light);
+    margin-bottom: var(--space-sm);
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+/* Ultra-advanced form inputs */
+.form-input {
+    width: 100%;
+    padding: var(--space-md) var(--space-lg);
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius-xl);
+    background: linear-gradient(135deg,
+            rgba(255, 255, 255, 0.05) 0%,
+            rgba(255, 255, 255, 0.02) 100%);
+    backdrop-filter: blur(20px);
+    color: var(--text-light);
+    font-size: 1rem;
+    font-weight: 500;
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    position: relative;
+}
+
+.form-input::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+    font-weight: 400;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: var(--neon-cyan);
+    background: linear-gradient(135deg,
+            rgba(0, 255, 255, 0.08) 0%,
+            rgba(255, 0, 255, 0.04) 100%);
+    box-shadow:
+        0 0 0 3px rgba(0, 255, 255, 0.2),
+        0 10px 25px rgba(0, 255, 255, 0.3),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    text-shadow: 0 0 10px rgba(0, 255, 255, 0.8);
+    transform: translateY(-2px);
+}
+
+/* Next-gen submit button */
+.submit-btn {
+    width: 100%;
+    padding: var(--space-lg);
+    border: none;
+    border-radius: var(--radius-xl);
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    /* Ultra-advanced neon gradient */
+    background: linear-gradient(135deg,
+            var(--neon-cyan) 0%,
+            var(--neon-purple) 50%,
+            var(--neon-pink) 100%);
+    color: var(--text-dark);
+    box-shadow:
+        0 15px 35px rgba(0, 255, 255, 0.4),
+        inset 0 2px 0 rgba(255, 255, 255, 0.3);
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    position: relative;
+    overflow: hidden;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Cyber energy effect */
+.submit-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg,
+            transparent 0%,
+            rgba(255, 255, 255, 0.4) 50%,
+            transparent 100%);
+    transition: left 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.submit-btn:hover::before {
+    left: 100%;
+}
+
+.submit-btn:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow:
+        0 25px 50px rgba(0, 255, 255, 0.6),
+        inset 0 3px 0 rgba(255, 255, 255, 0.5);
+    filter: brightness(1.3) saturate(1.4);
+}
+
+.submit-btn:active {
+    transform: translateY(-2px) scale(0.98);
+    box-shadow:
+        0 15px 30px rgba(0, 255, 255, 0.5),
+        inset 0 2px 0 rgba(255, 255, 255, 0.4);
+}
+
+/* Cyber loading state */
+.submit-btn.loading {
+    background: linear-gradient(135deg,
+            rgba(0, 255, 255, 0.3) 0%,
+            rgba(255, 0, 255, 0.3) 100%);
+    color: var(--text-light);
+    cursor: not-allowed;
+    animation: cyber-loading-pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes cyber-loading-pulse {
+
+    0%,
+    100% {
+        box-shadow: 0 15px 35px rgba(0, 255, 255, 0.2);
+        filter: brightness(0.8);
+    }
+
+    50% {
+        box-shadow: 0 15px 35px rgba(255, 0, 255, 0.4);
+        filter: brightness(1.2);
+    }
+}
+
+/* Ultra-modern form links */
+.form-links {
+    text-align: center;
+    margin-top: var(--space-xl);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.form-link {
+    color: var(--neon-cyan);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
+
+.form-link:hover {
+    color: var(--neon-pink);
+    text-shadow: 0 0 15px rgba(255, 0, 255, 0.8);
+    transform: translateY(-1px);
+}
+
+/* Mobile responsive design */
+@media (max-width: 768px) {
+    .login-container {
+        padding: var(--space-md);
+    }
+
+    .login-form {
+        padding: var(--space-xl);
+        max-width: 100%;
+    }
+
+    .login-title {
+        font-size: 2rem;
+        margin-bottom: var(--space-lg);
+    }
+
+    .form-group {
+        margin-bottom: var(--space-lg);
+    }
+
+    .form-input {
+        padding: var(--space-md);
+    }
+
+    .submit-btn {
+        padding: var(--space-md);
+        font-size: 1rem;
+    }
+}
